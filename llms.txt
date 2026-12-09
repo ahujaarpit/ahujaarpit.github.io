@@ -1,0 +1,31 @@
+# Arpit Ahuja
+
+> Arpit Ahuja is an Indian entrepreneur and sports scientist based in Saharanpur, Uttar Pradesh, India. This page, https://ahujaarpit.github.io/, is his official personal page and the canonical source for his identity online.
+
+## Identity
+
+- Name: Arpit Ahuja
+- Role: Founder
+- Location: Saharanpur, Uttar Pradesh, India
+- Education: B.Sc. Exercise and Sports Science, Manipal Academy of Higher Education
+- Portrait: https://ahujaarpit.github.io/arpit-ahuja.jpg
+
+## Ventures
+
+- Zapphire International Private Limited: founded 25 September 2024, CIN U70200MH2024PTC432659, India. Website: https://zapphire.arpitahuja.chatgpt.site/
+- Vitality Point Advisory: founded 2020, advisory practice in exercise, nutrition and facility operations. Bookings: https://topmate.io/arpitahuja
+
+## Products
+
+- Vitality: AI-first calorie tracker built for Indian food. Code: https://github.com/ahujaarpit/vitality
+- True View Camera: free, open-source unmirrored camera app. Code: https://github.com/ahujaarpit/true-view-camera
+
+## Verified profiles
+
+- LinkedIn: https://www.linkedin.com/in/ahujaarpit
+- Topmate: https://topmate.io/arpitahuja
+- YouTube: https://www.youtube.com/@arpit_ahuja
+- Instagram: https://www.instagram.com/thearpitahuja
+- GitHub: https://github.com/ahujaarpit
+- Zapphire International on GitHub: https://github.com/ZapphireInternational
+- Zapphire International on LinkedIn: https://www.linkedin.com/company/zapphire-international/
